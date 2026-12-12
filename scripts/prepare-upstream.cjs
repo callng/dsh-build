@@ -10,7 +10,7 @@ const adaptations = [
   ],
   [
     'apps/desktop/scripts/electron-builder-config.mjs',
-    'const policy = packagesMacOS && unsigned ? undefined : resolveDesktopPolicyEnvironment(env)',
+    'const policy = !packagesWindows && unsigned ? undefined : resolveDesktopPolicyEnvironment(env)',
     'const policy = unsigned ? undefined : resolveDesktopPolicyEnvironment(env)',
   ],
 ];
